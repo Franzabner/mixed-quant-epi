@@ -1,10 +1,18 @@
 # Contributing
 
-Replicate with your own mixed-quant configs and hardware.
+This repository is a public paper scaffold. Contributions should improve public-safe framing, research questions, documentation structure, or review checklists.
 
-1. Generate configs using `code/surgery/mixed_quantizer.py` or create your own
-2. Quantize with llama.cpp, deploy, and measure power
-3. Calculate EPI using [epi-bench](https://github.com/Franzabner/epi-bench)
-4. Submit to `data/community/` via PR
+Do not submit:
 
-Especially welcome: results on non-ARM hardware (x86, GPU) to compare Pareto frontiers across architectures.
+- model weights;
+- datasets;
+- private corpus or training corpus excerpts;
+- benchmark results or eval results without human review;
+- power traces from private systems;
+- endpoint, token, secret, or private key material;
+- client, customer, or deployment claims;
+- private harness, workflow, or infrastructure details.
+
+Measurement, configuration, or result contributions require human review before they can be described as public evidence.
+
+License files are not changed by contribution. Any license change requires human review.
